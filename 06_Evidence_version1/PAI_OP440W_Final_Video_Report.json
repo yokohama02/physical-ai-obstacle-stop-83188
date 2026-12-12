@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "ai_run": "REUSED_VERIFIED_OP440F",
+  "lidar_run": "NEW_OP440W_GAZEBO_WINDOW_ONLY_CAPTURE",
+  "lidar_trigger_front_m": 1.046537160873413,
+  "lidar_end_front_m": 1.0553722381591797,
+  "lidar_guardian_result_verified": true,
+  "playback_rate_ai": 1,
+  "playback_rate_lidar": 1.0,
+  "two_full_runs": true,
+  "window_only_white_marker_precheck_and_live_gate": "PASS",
+  "manual_visual_review_required": true,
+  "duration_seconds": 149.0,
+  "final_video": "PAI_FinalTask_83188_AI1x_LiDAR1x_OP440W.mp4",
+  "final_sha256": "058c117d8bb05d0f7676212058e20ce56d636c87d9ccff9047bc2ff282c86a2b",
+  "comparison_sha256": "9d85389ab700d79b260382b04f0ea5dcc7821b7bbeca9391cf633f1f97c9094a",
+  "historic_op440m_original_result_preserved": true
+}

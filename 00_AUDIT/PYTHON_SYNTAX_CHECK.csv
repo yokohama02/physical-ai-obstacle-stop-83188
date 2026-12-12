@@ -1,0 +1,16 @@
+﻿RelativePath,AST
+01_LiDAR_only/op440w_selftest.py,PASS
+01_LiDAR_only/op440w_lidar_controller.py,PASS
+01_LiDAR_only/op440w_finalize.py,PASS
+01_LiDAR_only/op440w_lidar_guardian.py,PASS
+01_LiDAR_only/op440w_runner.py,PASS
+02_AI_version1/op440_ai_candidate.py,PASS
+02_AI_version1/op440_ai_watchdog.py,PASS
+02_AI_version1/op440_capture.py,PASS
+02_AI_version1/op440_pause_service.py,PASS
+02_AI_version1/op440_bootstrap.py,PASS
+02_AI_version1/op440_ai_guardian.py,PASS
+02_AI_version1/op395_ai_watchdog/op395_logic.py,PASS
+03_AI_version2/inference/approach_risk.py,PASS
+03_AI_version2/runtime_shared/op395_logic.py,PASS
+05_Video_Editing/AI1_LiDAR/PAI_OP440X_video_edit_only.py,PASS

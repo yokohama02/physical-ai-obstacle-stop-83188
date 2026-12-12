@@ -1,0 +1,10 @@
+{
+  "reason": "STOP_OBSTACLE",
+  "world_pause_command_ok": true,
+  "max_speed_mps": 0.03034274326793359,
+  "measured_displacement_m": 2.214516263576856,
+  "last_front_m": 1.0553722381591797,
+  "trigger_front_m": 1.046537160873413,
+  "obstacle_stop": true,
+  "run_wall_seconds": 102.46
+}

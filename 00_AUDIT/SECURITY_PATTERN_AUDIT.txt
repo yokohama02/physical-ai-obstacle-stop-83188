@@ -1,0 +1,3 @@
+PATTERN_MATCH_COUNT: 0
+
+Pattern scanning is not a complete security review.

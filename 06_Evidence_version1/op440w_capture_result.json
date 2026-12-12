@@ -1,0 +1,52 @@
+{
+  "ai": {
+    "result": "PASS",
+    "source": "REUSED_VERIFIED_OP440F_AI_SIMULATION",
+    "video": "PAI_OP440_AI_Run_1x.mp4",
+    "duration_normal_seconds": 62.9,
+    "p_go_at_stop": 0.49283497087520783,
+    "ai_stop_front_m": 1.4874699115753174
+  },
+  "lidar": {
+    "reason": "STOP_OBSTACLE",
+    "world_pause_command_ok": true,
+    "max_speed_mps": 0.03034274326793359,
+    "measured_displacement_m": 2.214516263576856,
+    "last_front_m": 1.0553722381591797,
+    "trigger_front_m": 1.046537160873413,
+    "obstacle_stop": true,
+    "run_wall_seconds": 102.46,
+    "result": "PASS",
+    "initial_front_m": 3.2720108032226562,
+    "duration_normal_seconds": 84.1,
+    "video": "PAI_OP440_LIVE_8_Run_1x.mp4",
+    "guardian_result": {
+      "reason": "CONTROLLER_RESULT_VERIFIED_STOP_OBSTACLE",
+      "pause_command_ok": true
+    }
+  },
+  "video_gui_clean_gate": {
+    "result": "PASS",
+    "preflight": "GAZEBO_WINDOW_ONLY_PAUSED_FRAME_INSPECTED",
+    "live": "GAZEBO_WINDOW_ONLY_RUN_FRAME_SAMPLED",
+    "method": "FFMPEG_X11GRAB_WINDOW_ID",
+    "window_id": "0x3600013",
+    "window_dimensions": [
+      1920,
+      990
+    ],
+    "manual_final_video_review_required": true
+  },
+  "final_video": {
+    "result": "PASS",
+    "mode": "AI_1X_LIDAR_1X",
+    "playback_rate_ai": 1.0,
+    "playback_rate_lidar": 1.0,
+    "seconds_without_title": 147.0,
+    "filename": "PAI_Stage8_Submission_AIvLiDAR_OP440W.mp4",
+    "sha256": "9d85389ab700d79b260382b04f0ea5dcc7821b7bbeca9391cf633f1f97c9094a",
+    "full_continuous_runs": true
+  },
+  "result": "PASS",
+  "originals_unchanged": true
+}
